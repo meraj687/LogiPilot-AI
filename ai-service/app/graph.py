@@ -669,6 +669,21 @@ def generate_llm_assessment(state: InvestigationState) -> dict:
     try:
         llm = ChatOllama(model="llama3.2", temperature=0)
 
+        # Send these only when they apply: the small model otherwise copies
+        # them and describes active shipments as Delivered.
+        terminal_rules = ""
+        if state.get("validation_status") == "terminal_status":
+            terminal_rules = '''TERMINAL STATUS RULES:
+- State only that the supplied shipment record is marked {status}.
+- State that Python does not treat it as an active overdue shipment.
+- For Delivered: do not infer when delivery happened from the ETA.
+- For Cancelled: state that the cancellation reason was not provided, if relevant.
+- State that no active delay investigation is recommended.
+- Mention conditional verification only if the status is unexpected or disputed.
+- Do not recommend delay escalation.
+
+'''.format(status=state.get("shipment_status", "Unknown"))
+
         prompt = f'''You are the explanatory assistant inside LogiPilot AI.
 Write a concise operational interpretation (3-5 sentences) for the logistics
 operator using ONLY the verified facts and SOP excerpts below.
@@ -684,10 +699,7 @@ NON-NEGOTIABLE GROUNDING RULES:
 - Do not say that tracking discrepancies were checked, none were found, or that
   tracking is complete unless that exact fact is supplied.
 - Do not infer why a shipment was cancelled or delivered.
-- Do not say "no further action is required". For terminal statuses, state that
-  no active delay investigation is recommended, and mention that the status
-  should be verified by the responsible operations team if it is unexpected
-  or disputed.
+- Do not say "no further action is required".
 - Do not change or reinterpret the Python validation result or severity.
 - Do not invent a delay cause, tracking event, carrier response, or revised ETA.
 - If the root cause is unknown, explicitly say it remains unconfirmed.
@@ -699,16 +711,7 @@ NON-NEGOTIABLE GROUNDING RULES:
 - If a requested detail is not present, say it was not provided rather than
   guessing.
 
-TERMINAL STATUS RULES:
-If validation result is "terminal_status":
-- State only that the supplied shipment record is marked Delivered or Cancelled.
-- State that Python does not treat it as an active overdue shipment.
-- For Delivered: do not infer when delivery happened from the ETA.
-- For Cancelled: state that the cancellation reason was not provided, if relevant.
-- Mention conditional verification only if the status is unexpected or disputed.
-- Do not recommend delay escalation.
-
-VERIFIED SHIPMENT FACTS
+{terminal_rules}VERIFIED SHIPMENT FACTS
 Shipment ID: {state.get('shipment_id', 'Unknown')}
 Shipment status: {state.get('shipment_status', 'Unknown')}
 Estimated delivery (ETA): {state.get('estimated_delivery') or 'Not provided'}
