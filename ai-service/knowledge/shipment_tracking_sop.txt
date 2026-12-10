@@ -1,0 +1,34 @@
+
+LOGISTICS STANDARD OPERATING PROCEDURE
+DOCUMENT: SHIPMENT TRACKING AND MONITORING
+DOCUMENT TYPE: SAMPLE POLICY FOR LOGIPILOT AI
+
+1. PURPOSE
+Define the basic process for monitoring shipment progress.
+
+2. TRACKING VERIFICATION
+- Verify the shipment identifier.
+- Confirm origin and destination.
+- Check the current recorded location.
+- Review the estimated delivery time.
+- Compare available tracking updates against the expected schedule.
+
+3. TRACKING EXCEPTIONS
+Potential exceptions include:
+- Missing tracking updates.
+- Unexpected location changes.
+- Delivery date exceeded.
+- Inconsistent shipment status.
+- Unconfirmed delivery.
+
+4. MONITORING ACTIONS
+- Request updated tracking information from the carrier.
+- Record the latest verified location.
+- Update the shipment record when reliable information is available.
+- Escalate unresolved tracking exceptions.
+
+5. INCIDENT DOCUMENTATION
+Record verified facts separately from assumptions and recommendations.
+
+6. APPROVAL
+Shipment status changes and operational actions must follow the organization's authorized approval process.

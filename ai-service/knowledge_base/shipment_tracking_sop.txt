@@ -1,0 +1,32 @@
+﻿
+# SHIPMENT TRACKING STANDARD OPERATING PROCEDURE
+
+## Purpose
+This procedure explains how to monitor shipment progress and verify shipment status.
+
+## Steps
+1. Verify the shipment ID.
+2. Check the origin and destination.
+3. Review the current shipment location.
+4. Check the estimated delivery date.
+5. Compare the estimated delivery date with the current date and time.
+6. Identify missing or outdated tracking information.
+7. Record any tracking discrepancies.
+
+## Shipment Monitoring
+
+1. Continue monitoring the shipment while delivery remains unconfirmed.
+2. Review new tracking events and the latest known shipment location.
+3. Verify the shipment status when new tracking information becomes available.
+4. Continue monitoring until the shipment status is updated or delivery is confirmed.
+5. Record the final confirmed shipment status.
+
+## Terminal Shipment Status Handling
+
+1. Treat Delivered and Cancelled as terminal shipment statuses.
+2. Do not initiate an active delivery-delay investigation while the shipment remains in a confirmed terminal status.
+3. If the Delivered or Cancelled status is unexpected or disputed, verify the latest tracking record with the carrier or responsible operations team.
+4. Record any confirmed tracking discrepancy and update the shipment record accordingly.
+
+## Important
+If tracking information is unavailable, contact the carrier before making assumptions about shipment status.

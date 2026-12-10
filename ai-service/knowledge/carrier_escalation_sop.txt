@@ -1,0 +1,34 @@
+
+LOGISTICS STANDARD OPERATING PROCEDURE
+DOCUMENT: CARRIER ESCALATION
+DOCUMENT TYPE: SAMPLE POLICY FOR LOGIPILOT AI
+
+1. PURPOSE
+Establish a consistent procedure for escalating unresolved carrier-related shipment issues.
+
+2. INITIAL VERIFICATION
+- Confirm the shipment ID.
+- Verify the carrier name.
+- Review the last available tracking update.
+- Confirm the current shipment location.
+- Record the expected delivery date.
+
+3. CARRIER COMMUNICATION
+- Contact the carrier through an authorized communication channel.
+- Request an explanation for the delivery delay.
+- Request the latest shipment status.
+- Request a revised estimated delivery date.
+- Record the carrier's response.
+
+4. ESCALATION
+Escalate the incident to an operations supervisor when:
+- The carrier cannot provide a clear explanation.
+- The shipment remains overdue.
+- Tracking information is unavailable.
+- The issue requires operational intervention.
+
+5. FOLLOW-UP
+Document all communication and monitor the shipment until the incident is resolved.
+
+6. APPROVAL
+Only authorized employees may approve changes to shipment routing or carrier allocation.

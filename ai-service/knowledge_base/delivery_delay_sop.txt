@@ -1,0 +1,18 @@
+﻿DELIVERY DELAY STANDARD OPERATING PROCEDURE
+
+Purpose:
+This procedure explains how to handle delayed shipments.
+
+Steps:
+1. Verify the shipment ID and estimated delivery time.
+2. Check the latest known shipment location.
+3. Calculate how long the shipment has been overdue.
+4. Check whether the shipment status is already Delivered or Cancelled.
+5. Contact the carrier for an updated delivery estimate.
+6. Record the delay and investigation details.
+
+Escalation:
+If the shipment is overdue by more than 24 hours, escalate the case to the logistics operations team.
+
+Recommended action:
+Inform the customer about the delay only after verifying the latest available information.

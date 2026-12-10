@@ -1,0 +1,33 @@
+
+LOGISTICS STANDARD OPERATING PROCEDURE
+DOCUMENT: DELIVERY DELAY HANDLING
+DOCUMENT TYPE: SAMPLE POLICY FOR LOGIPILOT AI
+
+1. PURPOSE
+This document defines a standard procedure for investigating delayed shipments.
+
+2. INITIAL DELAY ASSESSMENT
+- Verify the shipment ID and estimated delivery date.
+- Check the latest recorded shipment location.
+- Calculate how long the shipment has been overdue.
+- Review available tracking updates.
+- Identify missing shipment information.
+
+3. POSSIBLE DELAY FACTORS
+- Transportation capacity constraints.
+- Road congestion or adverse weather.
+- Warehouse processing delays.
+- Incorrect shipment documentation.
+- Carrier scheduling problems.
+
+4. CORRECTIVE ACTIONS
+- Request an updated delivery estimate from the carrier.
+- Verify the shipment's latest tracking status.
+- Identify whether additional documentation is required.
+- Escalate unresolved delays to the operations supervisor.
+
+5. DOCUMENTATION
+Record the investigation findings, evidence, communication history and recommended corrective actions.
+
+6. APPROVAL
+Operational changes must be reviewed and approved by an authorized operations employee.

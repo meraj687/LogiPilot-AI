@@ -1,0 +1,22 @@
+[
+  {
+    "source": "carrier_escalation_sop.txt",
+    "chunk_number": 0,
+    "content": "\ufeffCARRIER ESCALATION STANDARD OPERATING PROCEDURE\n\nPurpose:\nThis procedure explains when and how to escalate shipment issues to carriers.\n\nSteps:\n1. Identify the affected shipment.\n2. Record the carrier name and tracking reference.\n3. Review the shipment's last known location.\n4. Contact the carrier support team.\n5. Request the reason for the delay and a revised delivery estimate.\n6. Record the carrier response.\n\nEscalation levels:\nMedium: Shipment is overdue by up to 24 hours.\nHigh: Shipment is overdue by more than 24 hours.\n\nImportant:\nDo not confirm a new delivery date without carrier confirmation."
+  },
+  {
+    "source": "delivery_delay_sop.txt",
+    "chunk_number": 0,
+    "content": "\ufeffDELIVERY DELAY STANDARD OPERATING PROCEDURE\n\nPurpose:\nThis procedure explains how to handle delayed shipments.\n\nSteps:\n1. Verify the shipment ID and estimated delivery time.\n2. Check the latest known shipment location.\n3. Calculate how long the shipment has been overdue.\n4. Check whether the shipment status is already Delivered or Cancelled.\n5. Contact the carrier for an updated delivery estimate.\n6. Record the delay and investigation details.\n\nEscalation:\nIf the shipment is overdue by more than 24 hours, escalate the case to the logistics operations team.\n\nRecommended action:\nInform the customer about the delay only after verifying the latest available information."
+  },
+  {
+    "source": "shipment_tracking_sop.txt",
+    "chunk_number": 0,
+    "content": "\ufeff\n# SHIPMENT TRACKING STANDARD OPERATING PROCEDURE\n\n## Purpose\nThis procedure explains how to monitor shipment progress and verify shipment status.\n\n## Steps\n1. Verify the shipment ID.\n2. Check the origin and destination.\n3. Review the current shipment location.\n4. Check the estimated delivery date.\n5. Compare the estimated delivery date with the current date and time.\n6. Identify missing or outdated tracking information.\n7. Record any tracking discrepancies.\n\n## Shipment Monitoring\n\n1. Continue monitoring the shipment while delivery remains unconfirmed.\n2. Review new tracking events and the latest known shipment location.\n3. Verify the shipment status when new tracking information becomes available.\n4. Continue monitoring until the shipment status is updated or delivery is confirmed.\n5. Record the final confirmed shipment status.\n\n## Terminal Shipment Status Handling\n\n1."
+  },
+  {
+    "source": "shipment_tracking_sop.txt",
+    "chunk_number": 1,
+    "content": "ntil the shipment status is updated or delivery is confirmed.\n5. Record the final confirmed shipment status.\n\n## Terminal Shipment Status Handling\n\n1. Treat Delivered and Cancelled as terminal shipment statuses.\n2. Do not initiate an active delivery-delay investigation while the shipment remains in a confirmed terminal status.\n3. If the Delivered or Cancelled status is unexpected or disputed, verify the latest tracking record with the carrier or responsible operations team.\n4. Record any confirmed tracking discrepancy and update the shipment record accordingly.\n\n## Important\nIf tracking information is unavailable, contact the carrier before making assumptions about shipment status."
+  }
+]

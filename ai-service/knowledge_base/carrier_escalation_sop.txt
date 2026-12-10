@@ -1,0 +1,19 @@
+﻿CARRIER ESCALATION STANDARD OPERATING PROCEDURE
+
+Purpose:
+This procedure explains when and how to escalate shipment issues to carriers.
+
+Steps:
+1. Identify the affected shipment.
+2. Record the carrier name and tracking reference.
+3. Review the shipment's last known location.
+4. Contact the carrier support team.
+5. Request the reason for the delay and a revised delivery estimate.
+6. Record the carrier response.
+
+Escalation levels:
+Medium: Shipment is overdue by up to 24 hours.
+High: Shipment is overdue by more than 24 hours.
+
+Important:
+Do not confirm a new delivery date without carrier confirmation.
